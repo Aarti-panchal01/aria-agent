@@ -164,7 +164,7 @@ See [`LIMITATIONS.md`](LIMITATIONS.md), [`CHANGELOG.md`](CHANGELOG.md), and
 ## Built by
 
 **Aarti Panchal** — 19-year-old AI/ML engineer at PES University, Bengaluru.
-C4GT 2026 Fellow · Product Engineer at Inverix · Founder of Closeli.
+
 
 [Portfolio](https://aarti-tech-portfolio.vercel.app) ·
 [LinkedIn](https://linkedin.com/in/aarti-panchal-93196a319) ·

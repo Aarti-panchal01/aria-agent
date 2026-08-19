@@ -18,7 +18,7 @@ load_dotenv(find_dotenv())
 
 # --- Constants -------------------------------------------------------------
 
-GROQ_MODEL = "llama-3.1-8b-instant"
+GROQ_MODEL = "openai/gpt-oss-20b"
 
 # The critic's ``overall`` score below which a finding is considered weak.
 REPLAN_THRESHOLD = 7

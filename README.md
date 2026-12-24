@@ -35,7 +35,7 @@ bar — then renders a structured, sourced report you can export to PDF. Sources
 (Web · arXiv · Wikipedia · GitHub) are toggleable, and every past run is saved
 to a resumable history.*
 
-🔗 **Try it live:** [agent-aria.streamlit.app](https://agent-aria.streamlit.app)
+🔗 **Try it live:** [agent-aria.streamlit.app](https://agent-aria.streamlit.app). It sleeps when nobody uses it. If you see "Zzzz", press the wake-up button and wait about a minute.
 
 ---
 
@@ -166,7 +166,7 @@ See [`LIMITATIONS.md`](LIMITATIONS.md), [`CHANGELOG.md`](CHANGELOG.md), and
 **Aarti Panchal** — 19-year-old AI/ML engineer at PES University, Bengaluru.
 
 
-[Portfolio](https://aarti-tech-portfolio.vercel.app) ·
+[Portfolio](https://aarti-panchal.site) ·
 [LinkedIn](https://linkedin.com/in/aarti-panchal-93196a319) ·
 [GitHub](https://github.com/Aarti-panchal01)
 

@@ -108,14 +108,7 @@ knowledge — every finding is live search):
 python scripts/run_examples.py   # requires your GROQ + TAVILY keys
 ```
 
-Two committed sample runs live in [`examples/`](examples/). Populate the table
-below from `examples/RESULTS.md`:
-
-| Topic | Subtasks | Avg critic score | Replan cycles | Sources used |
-| --- | --- | --- | --- | --- |
-| Compare Redis vs Memcached | _run to fill_ | _run to fill_ | _run to fill_ | _run to fill_ |
-| What is retrieval augmented generation | _run to fill_ | _run to fill_ | _run to fill_ | _run to fill_ |
-| How does transformer attention work | _run to fill_ | _run to fill_ | _run to fill_ | _run to fill_ |
+Two sample runs are in [`examples/`](examples/): Redis against Memcached, and retrieval augmented generation.
 
 ---
 
@@ -161,9 +154,27 @@ See [`LIMITATIONS.md`](LIMITATIONS.md), [`CHANGELOG.md`](CHANGELOG.md), and
 
 ---
 
+## Why I built it
+
+Most research tools write one answer and stop. I wanted one that reads its own draft, says what is weak and goes back for that part only.
+
+## What I learned
+
+- Planning, searching and judging work better as separate steps.
+- Redoing only the weak part is cheaper than starting again.
+- A small model marking its own work can be too kind, so the critic checks quality, not truth.
+
+## With more time
+
+- Read full articles and papers, not just search snippets.
+- Check claims against a second source.
+- Let the plan be shorter or longer depending on the question.
+
+---
+
 ## Built by
 
-**Aarti Panchal** — 19-year-old AI/ML engineer at PES University, Bengaluru.
+**Aarti Panchal** — AI/ML student at PES University, Bengaluru.
 
 
 [Portfolio](https://aarti-panchal.site) ·

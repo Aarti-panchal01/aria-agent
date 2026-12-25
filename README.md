@@ -177,7 +177,7 @@ Most research tools write one answer and stop. I wanted one that reads its own d
 **Aarti Panchal** — AI/ML student at PES University, Bengaluru.
 
 
-[Portfolio](https://aarti-panchal.site) ·
+[Portfolio](https://aarrtiiflux.me) ·
 [LinkedIn](https://linkedin.com/in/aarti-panchal-93196a319) ·
 [GitHub](https://github.com/Aarti-panchal01)
 
